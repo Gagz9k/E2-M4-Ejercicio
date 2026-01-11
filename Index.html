@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Refactorización ES6+</title>
+</head>
+<body>
+  <h1>Refactorización a ES6+</h1>
+  <p>Abre la consola del navegador para ver el resultado.</p>
+
+  <script>
+    // Objeto que representa a un usuario
+    const usuario = {
+      nombre: 'Ana',
+      edad: 24,
+      ciudad: 'Barcelona'
+    };
+
+    // Arrow function con desestructuración y template literals
+    const crearMensajePresentacion = ({ nombre, edad, ciudad }) => {
+      return `Hola, mi nombre es ${nombre}, tengo ${edad} años y vivo en la ciudad de ${ciudad}.`;
+    };
+
+    // Llamada a la función y salida por consola
+    const mensajeDeBienvenida = crearMensajePresentacion(usuario);
+    console.log(mensajeDeBienvenida);
+  </script>
+</body>
+</html>
